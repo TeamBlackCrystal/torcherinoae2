@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Lets Torcherino torches accelerate Applied Energistics 2 processing machines.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/yupix/torcherinoae2",
+		"updateUrl": "",
+		"authorList": ["yupix"],
+		"credits": "",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": ["Torcherino", "appliedenergistics2"],
+		"dependencies": ["Torcherino", "appliedenergistics2"],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
