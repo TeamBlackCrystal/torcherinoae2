@@ -15,7 +15,9 @@ Torches speed up these AE2 machines:
 Network machines (interfaces, drives, IO ports, …) are not affected.
 
 Each accelerated tick runs one normal machine tick, so the machine uses AE power for every extra tick as usual.
-A machine with no power or no work is not accelerated.
+A machine with no work, no power, or a blocked output (full output slot, or nowhere to push the result) is not
+accelerated: acceleration stops at the first extra tick that makes no progress, so such a machine runs only
+one or two extra ticks per torch tick (a stuck Inscriber still draws its normal power for those ticks).
 
 ## Requirements
 

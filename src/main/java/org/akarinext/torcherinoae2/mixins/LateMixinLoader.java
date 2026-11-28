@@ -1,6 +1,6 @@
 package org.akarinext.torcherinoae2.mixins;
 
-import java.util.Collections;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Set;
 
@@ -21,6 +21,10 @@ public class LateMixinLoader implements ILateMixinLoader {
 
     @Override
     public List<String> getMixins(Set<String> loadedMods) {
-        return Collections.singletonList("AE2MachineAcceleration_Mixin");
+        return Arrays.asList(
+            "AE2MachineAcceleration_Mixin",
+            "AE2InscriberProgress_Mixin",
+            "AE2AdvancedInscriberProgress_Mixin",
+            "AE2MolecularAssemblerProgress_Mixin");
     }
 }
