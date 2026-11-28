@@ -1,0 +1,22 @@
+// Add any additional repositories for your dependencies here.
+
+repositories {
+    // Torcherino (GTNH) is not on the GTNH maven; take the dev jar from its GitHub Releases without transitive deps.
+    exclusiveContent {
+        forRepository {
+            ivy {
+                name = 'Torcherino GitHub Releases'
+                url = 'https://github.com/czqwq/Torcherino-GTNH/releases/download/'
+                patternLayout {
+                    artifact '[revision]/[module]-[revision](-[classifier]).[ext]'
+                }
+                metadataSources {
+                    artifact()
+                }
+            }
+        }
+        filter {
+            includeGroup('czqwq')
+        }
+    }
+}
